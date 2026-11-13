@@ -1,0 +1,41 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===== Виртуальные окружения =====
+.venv/
+venv/
+env/
+.venv_check/
+
+# ===== Секреты и окружение =====
+.env
+.env.local
+*.env
+!.env.example
+# ===== Тесты и отчёты Allure =====
+allure-results/
+allure-report/
+*.png
+!pic/*.png
+
+# ===== IDE / редакторы =====
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# ===== ОС =====
+.DS_Store
+Thumbs.db
+
+# ===== Логи =====
+*.log
+gate-simulator/node_modules/
